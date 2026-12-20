@@ -14,6 +14,7 @@
 - [awesome-uncensored-ai-image-models](https://github.com/Anil-matcha/awesome-uncensored-ai-image-models) — Detailed image-generation and image-editing catalog.
 - [awesome-uncensored-ai-video-models](https://github.com/Anil-matcha/awesome-uncensored-ai-video-models) — Detailed video-generation and video-editing catalog.
 - [NSFW-AI-API](https://github.com/Anil-matcha/NSFW-AI-API) — NSFW detection and moderation for text and images, to screen prompts and outputs
+- [unrestricted.gg](https://unrestricted.gg) — Hosted uncensored LLM chat and OpenAI/Anthropic-compatible API from EZO Labs Inc.
 
 ## Contents
 
